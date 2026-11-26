@@ -1,0 +1,12 @@
+[
+  {
+    "idAutor": 1,
+    "nombre": "Gabriel",
+    "apellido": "Garcia Marquez"
+  },
+  {
+    "idAutor": 2,
+    "nombre": "Robert",
+    "apellido": "Martin"
+  }
+]

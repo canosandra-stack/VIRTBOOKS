@@ -1,0 +1,20 @@
+[
+  {
+    "tipoCliente": "Regular",
+    "tipoDocumento": "CC",
+    "documento": 1049625765,
+    "nombre": "Camilo Canaria",
+    "direccion": "CALLE 15 # 13 - 25",
+    "correo": "camica@gmail.com",
+    "telefono": 3143711245
+  },
+  {
+    "tipoCliente": "Regular",
+    "tipoDocumento": "TI",
+    "documento": 1059734562,
+    "nombre": "Danna Villareal",
+    "direccion": "Carrera14 # 12-18",
+    "correo": "juliavf@gmail.com",
+    "telefono": 3004563215
+  }
+]

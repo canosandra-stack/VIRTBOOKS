@@ -1,0 +1,71 @@
+[
+  {
+    "isbn": "9788497592208",
+    "titulo": "Cien Años de Soledad",
+    "autor": {
+      "idAutor": 1,
+      "nombre": "Gabriel",
+      "apellido": "Garcia Marquez"
+    },
+    "editorial": {
+      "idEditorial": 1,
+      "nombreEditorial": "Debolsillo"
+    },
+    "categoria": {
+      "idCategoria": 1,
+      "nombreCategoria": "Realismo Mágico"
+    },
+    "anioPublicacion": 1967,
+    "numeroPaginas": 489,
+    "precio": 59000.0,
+    "cantidadDisponible": 13,
+    "formato": "DIGITAL",
+    "porcentajeIva": 19
+  },
+  {
+    "isbn": "9780132350884",
+    "titulo": "Clean Code",
+    "autor": {
+      "idAutor": 2,
+      "nombre": "Robert",
+      "apellido": "Martin"
+    },
+    "editorial": {
+      "idEditorial": 2,
+      "nombreEditorial": "Prentice Hall"
+    },
+    "categoria": {
+      "idCategoria": 2,
+      "nombreCategoria": "Ingeniería de Software"
+    },
+    "anioPublicacion": 2008,
+    "numeroPaginas": 356,
+    "precio": 185000.0,
+    "cantidadDisponible": 1,
+    "formato": "FISICO",
+    "porcentajeIva": 19
+  },
+  {
+    "isbn": "9789588886411",
+    "titulo": "El Coronel No Tiene Quien Le Escriba",
+    "autor": {
+      "idAutor": 1,
+      "nombre": "Gabriel",
+      "apellido": "Garcia Marquez"
+    },
+    "editorial": {
+      "idEditorial": 1,
+      "nombreEditorial": "Debolsillo"
+    },
+    "categoria": {
+      "idCategoria": 3,
+      "nombreCategoria": "Novela Corta"
+    },
+    "anioPublicacion": 1961,
+    "numeroPaginas": 80,
+    "precio": 45000.0,
+    "cantidadDisponible": 2,
+    "formato": "FISICO",
+    "porcentajeIva": 19
+  }
+]

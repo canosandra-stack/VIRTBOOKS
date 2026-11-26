@@ -1,0 +1,14 @@
+[
+  {
+    "idCategoria": 1,
+    "nombreCategoria": "Realismo Mágico"
+  },
+  {
+    "idCategoria": 2,
+    "nombreCategoria": "Ingeniería de Software"
+  },
+  {
+    "idCategoria": 3,
+    "nombreCategoria": "Novela Corta"
+  }
+]

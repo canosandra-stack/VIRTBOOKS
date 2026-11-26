@@ -1,0 +1,316 @@
+[
+  {
+    "idCompra": 1,
+    "cliente": {
+      "tipoCliente": "Regular",
+      "tipoDocumento": "CC",
+      "documento": 1049625765,
+      "nombre": "Camilo Canaria",
+      "direccion": "CALLE 15 # 13 - 25",
+      "correo": "camica@gmail.com",
+      "telefono": 3143711245
+    },
+    "fecha": "2026-11-13T02:44:42.716447",
+    "items": [
+      {
+        "libro": {
+          "isbn": "9788497592208",
+          "titulo": "Cien Años de Soledad",
+          "autor": {
+            "idAutor": 1,
+            "nombre": "Gabriel",
+            "apellido": "Garcia Marquez"
+          },
+          "editorial": {
+            "idEditorial": 1,
+            "nombreEditorial": "Debolsillo"
+          },
+          "categoria": {
+            "idCategoria": 1,
+            "nombreCategoria": "Realismo Mágico"
+          },
+          "anioPublicacion": 1967,
+          "numeroPaginas": 489,
+          "precio": 59000.0,
+          "cantidadDisponible": 17,
+          "formato": "DIGITAL",
+          "porcentajeIva": 19
+        },
+        "cantidad": 1,
+        "precioUnitario": 59000.0,
+        "porcentajeIva": 19
+      }
+    ]
+  },
+  {
+    "idCompra": 2,
+    "cliente": {
+      "tipoCliente": "Regular",
+      "tipoDocumento": "TI",
+      "documento": 1059734562,
+      "nombre": "Danna Villareal",
+      "direccion": "Carrera14 # 12-18",
+      "correo": "juliavf@gmail.com",
+      "telefono": 3004563215
+    },
+    "fecha": "2026-11-13T02:45:16.258224200",
+    "items": [
+      {
+        "libro": {
+          "isbn": "9780132350884",
+          "titulo": "Clean Code",
+          "autor": {
+            "idAutor": 2,
+            "nombre": "Robert",
+            "apellido": "Martin"
+          },
+          "editorial": {
+            "idEditorial": 2,
+            "nombreEditorial": "Prentice Hall"
+          },
+          "categoria": {
+            "idCategoria": 2,
+            "nombreCategoria": "Ingeniería de Software"
+          },
+          "anioPublicacion": 2008,
+          "numeroPaginas": 356,
+          "precio": 185000.0,
+          "cantidadDisponible": 2,
+          "formato": "FISICO",
+          "porcentajeIva": 19
+        },
+        "cantidad": 2,
+        "precioUnitario": 185000.0,
+        "porcentajeIva": 19
+      }
+    ]
+  },
+  {
+    "idCompra": 1,
+    "cliente": {
+      "tipoCliente": "Regular",
+      "tipoDocumento": "TI",
+      "documento": 1059734562,
+      "nombre": "Danna Villareal",
+      "direccion": "Carrera14 # 12-18",
+      "correo": "juliavf@gmail.com",
+      "telefono": 3004563215
+    },
+    "fecha": "2026-11-13T02:49:08.770776600",
+    "items": [
+      {
+        "libro": {
+          "isbn": "9789588886411",
+          "titulo": "El Coronel No Tiene Quien Le Escriba",
+          "autor": {
+            "idAutor": 1,
+            "nombre": "Gabriel",
+            "apellido": "Garcia Marquez"
+          },
+          "editorial": {
+            "idEditorial": 1,
+            "nombreEditorial": "Debolsillo"
+          },
+          "categoria": {
+            "idCategoria": 3,
+            "nombreCategoria": "Novela Corta"
+          },
+          "anioPublicacion": 1961,
+          "numeroPaginas": 80,
+          "precio": 45000.0,
+          "cantidadDisponible": 3,
+          "formato": "FISICO",
+          "porcentajeIva": 19
+        },
+        "cantidad": 2,
+        "precioUnitario": 45000.0,
+        "porcentajeIva": 19
+      }
+    ]
+  },
+  {
+    "idCompra": 2,
+    "cliente": {
+      "tipoCliente": "Regular",
+      "tipoDocumento": "TI",
+      "documento": 1059734562,
+      "nombre": "Danna Villareal",
+      "direccion": "Carrera14 # 12-18",
+      "correo": "juliavf@gmail.com",
+      "telefono": 3004563215
+    },
+    "fecha": "2026-11-13T02:50:48.721232500",
+    "items": [
+      {
+        "libro": {
+          "isbn": "9789588886411",
+          "titulo": "El Coronel No Tiene Quien Le Escriba",
+          "autor": {
+            "idAutor": 1,
+            "nombre": "Gabriel",
+            "apellido": "Garcia Marquez"
+          },
+          "editorial": {
+            "idEditorial": 1,
+            "nombreEditorial": "Debolsillo"
+          },
+          "categoria": {
+            "idCategoria": 3,
+            "nombreCategoria": "Novela Corta"
+          },
+          "anioPublicacion": 1961,
+          "numeroPaginas": 80,
+          "precio": 45000.0,
+          "cantidadDisponible": 3,
+          "formato": "FISICO",
+          "porcentajeIva": 19
+        },
+        "cantidad": 4,
+        "precioUnitario": 45000.0,
+        "porcentajeIva": 19
+      }
+    ]
+  },
+  {
+    "idCompra": 3,
+    "cliente": {
+      "tipoCliente": "Regular",
+      "tipoDocumento": "CC",
+      "documento": 1049625765,
+      "nombre": "Camilo Canaria",
+      "direccion": "CALLE 15 # 13 - 25",
+      "correo": "camica@gmail.com",
+      "telefono": 3143711245
+    },
+    "fecha": "2026-11-13T02:53:35.983656100",
+    "items": [
+      {
+        "libro": {
+          "isbn": "9789588886411",
+          "titulo": "El Coronel No Tiene Quien Le Escriba",
+          "autor": {
+            "idAutor": 1,
+            "nombre": "Gabriel",
+            "apellido": "Garcia Marquez"
+          },
+          "editorial": {
+            "idEditorial": 1,
+            "nombreEditorial": "Debolsillo"
+          },
+          "categoria": {
+            "idCategoria": 3,
+            "nombreCategoria": "Novela Corta"
+          },
+          "anioPublicacion": 1961,
+          "numeroPaginas": 80,
+          "precio": 45000.0,
+          "cantidadDisponible": 3,
+          "formato": "FISICO",
+          "porcentajeIva": 19
+        },
+        "cantidad": 3,
+        "precioUnitario": 45000.0,
+        "porcentajeIva": 19
+      }
+    ]
+  },
+  {
+    "idCompra": 1,
+    "cliente": {
+      "tipoCliente": "Regular",
+      "tipoDocumento": "TI",
+      "documento": 1059734562,
+      "nombre": "Danna Villareal",
+      "direccion": "Carrera14 # 12-18",
+      "correo": "juliavf@gmail.com",
+      "telefono": 3004563215
+    },
+    "fecha": "2026-11-13T11:21:09.764934300",
+    "items": [
+      {
+        "libro": {
+          "isbn": "9788497592208",
+          "titulo": "Cien Años de Soledad",
+          "autor": {
+            "idAutor": 1,
+            "nombre": "Gabriel",
+            "apellido": "Garcia Marquez"
+          },
+          "editorial": {
+            "idEditorial": 1,
+            "nombreEditorial": "Debolsillo"
+          },
+          "categoria": {
+            "idCategoria": 1,
+            "nombreCategoria": "Realismo Mágico"
+          },
+          "anioPublicacion": 1967,
+          "numeroPaginas": 489,
+          "precio": 59000.0,
+          "cantidadDisponible": 13,
+          "formato": "DIGITAL",
+          "porcentajeIva": 19
+        },
+        "cantidad": 4,
+        "precioUnitario": 59000.0,
+        "porcentajeIva": 19
+      },
+      {
+        "libro": {
+          "isbn": "9780132350884",
+          "titulo": "Clean Code",
+          "autor": {
+            "idAutor": 2,
+            "nombre": "Robert",
+            "apellido": "Martin"
+          },
+          "editorial": {
+            "idEditorial": 2,
+            "nombreEditorial": "Prentice Hall"
+          },
+          "categoria": {
+            "idCategoria": 2,
+            "nombreCategoria": "Ingeniería de Software"
+          },
+          "anioPublicacion": 2008,
+          "numeroPaginas": 356,
+          "precio": 185000.0,
+          "cantidadDisponible": 1,
+          "formato": "FISICO",
+          "porcentajeIva": 19
+        },
+        "cantidad": 1,
+        "precioUnitario": 185000.0,
+        "porcentajeIva": 19
+      },
+      {
+        "libro": {
+          "isbn": "9789588886411",
+          "titulo": "El Coronel No Tiene Quien Le Escriba",
+          "autor": {
+            "idAutor": 1,
+            "nombre": "Gabriel",
+            "apellido": "Garcia Marquez"
+          },
+          "editorial": {
+            "idEditorial": 1,
+            "nombreEditorial": "Debolsillo"
+          },
+          "categoria": {
+            "idCategoria": 3,
+            "nombreCategoria": "Novela Corta"
+          },
+          "anioPublicacion": 1961,
+          "numeroPaginas": 80,
+          "precio": 45000.0,
+          "cantidadDisponible": 2,
+          "formato": "FISICO",
+          "porcentajeIva": 19
+        },
+        "cantidad": 1,
+        "precioUnitario": 45000.0,
+        "porcentajeIva": 19
+      }
+    ]
+  }
+]
